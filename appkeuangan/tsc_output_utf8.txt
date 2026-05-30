@@ -1,0 +1,12 @@
+﻿resources/js/components/nav-footer.tsx(34,49): error TS2345: Argument of type 'string | UrlMethodPair | undefined' is not assignable to parameter of type 'NonNullable<string | UrlMethodPair | undefined>'.
+  Type 'undefined' is not assignable to type 'NonNullable<string | UrlMethodPair | undefined>'.
+resources/js/layouts/settings/layout.tsx(61,47): error TS2345: Argument of type 'string | UrlMethodPair | undefined' is not assignable to parameter of type 'NonNullable<string | UrlMethodPair | undefined>'.
+  Type 'undefined' is not assignable to type 'NonNullable<string | UrlMethodPair | undefined>'.
+resources/js/layouts/settings/layout.tsx(66,61): error TS2345: Argument of type 'string | UrlMethodPair | undefined' is not assignable to parameter of type 'NonNullable<string | UrlMethodPair | undefined>'.
+  Type 'undefined' is not assignable to type 'NonNullable<string | UrlMethodPair | undefined>'.
+resources/js/pages/debts/components/actions-cell.tsx(11,8): error TS2307: Cannot find module '@/components/ui/alert-dialog' or its corresponding type declarations.
+resources/js/pages/debts/components/actions-cell.tsx(13,22): error TS2307: Cannot find module '@/types/debts' or its corresponding type declarations.
+resources/js/pages/debts/components/debt-summary-card.tsx(2,22): error TS2307: Cannot find module '@/types/debts' or its corresponding type declarations.
+resources/js/pages/debts/components/edit-debt-modal.tsx(18,22): error TS2307: Cannot find module '@/types/debts' or its corresponding type declarations.
+resources/js/pages/debts/components/payments-list.tsx(1,29): error TS2307: Cannot find module '@/types/debts' or its corresponding type declarations.
+resources/js/pages/debts/Index.tsx(6,32): error TS2307: Cannot find module '@/types/debts' or its corresponding type declarations.
