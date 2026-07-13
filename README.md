@@ -1,6 +1,6 @@
-# ProjectCashflow
+# Cashflow Management System
 
-ProjectCashflow adalah aplikasi manajemen keuangan (cashflow) untuk mencatat dan mengelola transaksi finansial pengguna.
+Cashflow Management System adalah aplikasi manajemen keuangan (cashflow) untuk mencatat dan mengelola transaksi finansial pengguna.
 
 ## Web (Aplikasi)
 
